@@ -26,7 +26,7 @@ Wtyczka do Chrome „Kwota na PLN”: zaznacz na stronie kwotę w obcej walucie,
 
 ## Prywatność
 
-Zaznaczony tekst nie opuszcza przeglądarki, a pola haseł są pomijane. Wtyczka łączy się tylko z `api.nbp.pl` po tabele kursów.
+Zaznaczony tekst nie opuszcza przeglądarki, a pola haseł są pomijane. Wtyczka łączy się tylko z `api.nbp.pl` po tabele kursów. Pełna treść: [polityka prywatności](PRIVACY.md).
 
 ## Testy
 
